@@ -1,0 +1,16 @@
+{
+  "name": "sap-mock",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "db:init": "node db/init.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0"
+  }
+}
