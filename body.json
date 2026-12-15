@@ -1,0 +1,14 @@
+{
+  "dealerId": "DLR-1001",
+  "currency": "BYN",
+  "exchangeRate": 3.2450,
+  "logistics": {
+    "trucks": [ { "type": "GAZELLE_1_5T", "count": 1, "freightCostUsd": 45.00 } ],
+    "totalFreightByn": 146.03,
+    "plantDeliveryByn": 0
+  },
+  "items": [
+    { "matnr": "MAT-10045", "plant": "MIN1", "qty": 45, "unitPriceByn": 199.44, "lineTotalByn": 8974.80 }
+  ],
+  "grandTotalByn": 9120.83
+}
